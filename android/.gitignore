@@ -3,3 +3,8 @@ gen/
 classes/
 dex/
 assets/
+
+# 签名密钥不入库
+keystore.jks
+*.jks
+*.keystore
